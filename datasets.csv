@@ -1,0 +1,5 @@
+dataset,bands,filename,doi_url
+Houston (2013),144,Houston2013.mat,https://doi.org/10.5281/zenodo.17217113
+Salinas,204,Salinas_corrected.mat,https://doi.org/10.5281/zenodo.15771735
+Pavia Center,102,PaviaCentre.mat,https://doi.org/10.5281/zenodo.10638886
+Pavia University,103,PaviaUniversity.mat,https://doi.org/10.5281/zenodo.10638886
